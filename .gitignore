@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+*.out
+
+.vscode/
+**/.vscode/
+
+tempCodeRunnerFile.*
+
+Lab manual-DSAL-2024-28.pdf
